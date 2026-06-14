@@ -18,7 +18,7 @@
   "networkType": "mainnet",
   "issuanceRewards": false,
   "nativeToken": "ITANI",
-  "docsUrl": "https://github.com/itanidreams-dev/iTani-Network-Chain",
+  "docsUrl": "https://www.itaninetworkchain.com/",
   "firehose": {
     "blockType": "sf.ethereum.type.v2.Block",
     "evmExtendedModel": false,
